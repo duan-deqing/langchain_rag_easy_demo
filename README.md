@@ -106,7 +106,7 @@ pip install -r requirements.txt
 1. 在项目根目录创建 `.env` 文件
 2. 配置阿里云 DashScope API 密钥：
 
-```
+```txt
 DASHSCOPE_API_KEY=your_api_key_here
 ```
 
